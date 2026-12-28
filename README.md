@@ -78,7 +78,7 @@ The game remembers all of your settings. All menus work with a keyboard, a gamep
 - **Look.** The floodlit night style is a preset in `world/lookdev.js`. Each world mesh has a role, and a preset replaces the material for each role. Bloom loads only when you need it, and the shadow map updates only when the ball moves.
 - **Performance.** The pixel ratio has a maximum of 2. The resolution decreases on slow frames and increases again when there is spare time. The loop stops when the game pauses or the tab is hidden.
 
-For the full architecture, refer to [CLAUDE.md](CLAUDE.md).
+For code rules and conventions, refer to [AGENTS.md](AGENTS.md).
 
 ## Project layout
 

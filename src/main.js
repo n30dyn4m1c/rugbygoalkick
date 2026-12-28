@@ -176,7 +176,7 @@ const game = createGame({
     const record = summary.mode === 'pressure'
       ? scores.recordPressure(summary)
       : summary.mode === 'daily'
-        ? scores.recordDaily({ points: summary.points, date: todayKey() })
+        ? scores.recordDaily({ points: summary.points, date: todayKey(), difficulty: summary.difficulty })
         : scores.recordMatch(summary);
     screens.fillSummary({ ...summary, record });
     game.setActive(false);
