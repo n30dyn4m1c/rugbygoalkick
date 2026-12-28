@@ -80,7 +80,6 @@ python3 scripts/contact-sheet.py   # tile screenshots/ into one sheet per size (
 - In smoke tests, wait on game time, not wall time: software GL frames are slow.
 - `roundAtDifficulty` draws four random values in a fixed order, so a seed stays comparable across difficulty settings. Keep it that way.
 - Daily kicks are seeded from the local date. The difficulty setting still scales them.
-- Bests are stored per difficulty, but the daily result is currently saved without one (`onMatchEnd` in `src/main.js`).
 - Tuning targets are asserted in `test/simulate.test.js`. Changing physics constants can break them.
 - `npm run icons` overwrites the committed PNGs.
 - `screenshots/` is ignored by git. The README images in `docs/screenshots/` are committed.
