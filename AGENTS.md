@@ -90,6 +90,7 @@ python3 scripts/contact-sheet.py   # tile screenshots/ into one sheet per size (
 
 ## Docs
 
+- [docs/DECISIONS.md](docs/DECISIONS.md): what Neo has decided. Read it before starting, and add an entry when Neo makes a decision.
 - [README.md](README.md): features, controls, modes, settings.
 - [REVAMP_PROMPT.md](REVAMP_PROMPT.md) and [docs/REVAMP_PLAN.md](docs/REVAMP_PLAN.md): the brief and plan for the finished revamp. Background, not current rules.
 - [docs/UX_BENCHMARK_REVIEW.md](docs/UX_BENCHMARK_REVIEW.md): UI/UX review against other kicking games.
